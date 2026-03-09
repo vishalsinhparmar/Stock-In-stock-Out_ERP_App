@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "Stock ERP",
+    "slug": "stock-erp-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1E40AF"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.stockerp.mobile",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Stock ERP uses the camera to scan barcodes and QR codes for quick stock lookup."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1E40AF"
+      },
+      "package": "com.stockerp.mobile",
+      "permissions": ["android.permission.CAMERA"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Stock ERP uses the camera to scan barcodes and QR codes for quick stock lookup."
+        }
+      ]
+    ]
+  }
+}
+
